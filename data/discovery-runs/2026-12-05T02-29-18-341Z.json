@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "status": "success",
+  "completed_at": "2026-12-05T02:29:18.341Z",
+  "repositories": [
+    {
+      "id": "elementalsouls/claude-bughunter",
+      "stars": 35329,
+      "forks": 3493
+    }
+  ]
+}

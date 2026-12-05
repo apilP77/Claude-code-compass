@@ -296,6 +296,56 @@
       "last_reviewed": null
     },
     {
+      "id": "elementalsouls/claude-bughunter",
+      "owner": "elementalsouls",
+      "name": "Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "category": "skills",
+      "tags": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "license_spdx": "MIT",
+      "stars": 35329,
+      "forks": 3493,
+      "pros": [
+        "Comprehensive coverage of external attack surfaces and enterprise platform CVE chains",
+        "Works across multiple agent harnesses with a single installation script"
+      ],
+      "cons": [
+        "Internal Active Directory and post-exploitation attacks are intentionally out of scope",
+        "Can trigger runtime model refusals if explicit safeguards are not configured"
+      ],
+      "security_notes": "The README does not document arbitrary code execution. Regarding API keys, it states the install asks for a HackerOne API username and token to let the HackerOne MCP read private programs and your own reports, but notes they can be left blank because all skills and public tools work without them.",
+      "summary": "This repository provides a drop-in bundle of 85 skills and 16 slash commands designed to turn Claude Code into a senior bug-hunting and red-team operator. It covers methodology, web application vulnerability classes derived from disclosed reports, enterprise platform attack matrices, and reporting tools. The skills load automatically when testing targets in plain English.",
+      "best_for": "Security researchers and penetration testers conducting authorized bug bounties or external red-team engagements.",
+      "highlights": [
+        "85 auto-loaded skills covering web app vulnerabilities, enterprise platforms, and reporting",
+        "681 disclosed-report patterns mapped from real HackerOne reports",
+        "Multi-harness support for Claude Code, OpenCode, Codex CLI, Hermes Agent, and Google AntiGravity"
+      ],
+      "getting_started": "/plugin marketplace add elementalsouls/Claude-BugHunter",
+      "ai_generated_at": "2026-12-05T02:29:17.917Z",
+      "ai_model": "gemini-3.5-flash-lite",
+      "listing_status": "unreviewed",
+      "last_reviewed": null
+    },
+    {
       "id": "donchitos/claude-code-game-studios",
       "owner": "Donchitos",
       "name": "Claude-Code-Game-Studios",
