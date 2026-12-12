@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "success",
+  "completed_at": "2026-12-12T10:34:33.262Z",
+  "repositories": [
+    {
+      "id": "zebbern/claude-code-guide",
+      "stars": 4743,
+      "forks": 477
+    },
+    {
+      "id": "elementalsouls/claude-bughunter",
+      "stars": 37704,
+      "forks": 3527
+    }
+  ]
+}

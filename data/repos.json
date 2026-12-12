@@ -296,6 +296,56 @@
       "last_reviewed": null
     },
     {
+      "id": "elementalsouls/claude-bughunter",
+      "owner": "elementalsouls",
+      "name": "Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "category": "skills",
+      "tags": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "license_spdx": "MIT",
+      "stars": 37704,
+      "forks": 3527,
+      "pros": [
+        "Integrates directly with Claude Code and supports multiple agent harnesses",
+        "Includes extensive real-world pattern mappings derived from hundreds of disclosed reports"
+      ],
+      "cons": [
+        "Strictly limits scope to external attack surfaces, omitting internal Active Directory and post-exploitation",
+        "May hit runtime cyber safeguards on LLM platforms unless proper verification programs are enrolled"
+      ],
+      "security_notes": "The README notes that the install asks for a HackerOne username and API keys, which are optional and only used for reading private programs and reports. It does not document arbitrary code execution.",
+      "summary": "This repository provides a comprehensive bundle of skills, slash commands, and engagement patterns designed to guide Claude Code through bug hunting, web application pentesting, and external red-team assessments. It structures agent behavior around real-world disclosed report patterns, specific vulnerability classes, and enterprise attack matrices.",
+      "best_for": "Security researchers and penetration testers conducting authorized external web application tests and bug bounty hunting.",
+      "highlights": [
+        "85 skills covering web vulnerability classes, enterprise platforms, reporting, and recon",
+        "16 slash commands for automated workflow scaffolding and triage",
+        "Support for multi-agent harnesses including Claude Code, OpenCode, and OpenAI Codex CLI"
+      ],
+      "getting_started": "/plugin marketplace add elementalsouls/Claude-BugHunter",
+      "ai_generated_at": "2026-12-12T10:34:32.962Z",
+      "ai_model": "gemini-3.5-flash-lite",
+      "listing_status": "unreviewed",
+      "last_reviewed": null
+    },
+    {
       "id": "donchitos/claude-code-game-studios",
       "owner": "Donchitos",
       "name": "Claude-Code-Game-Studios",
@@ -329,6 +379,60 @@
       ],
       "getting_started": "git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game",
       "ai_generated_at": "2026-11-02T15:53:01.878Z",
+      "ai_model": "gemini-3.5-flash-lite",
+      "listing_status": "unreviewed",
+      "last_reviewed": null
+    },
+    {
+      "id": "zebbern/claude-code-guide",
+      "owner": "zebbern",
+      "name": "claude-code-guide",
+      "url": "https://github.com/zebbern/claude-code-guide",
+      "description": "Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!",
+      "category": "skills",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "ai-agent-tools",
+        "anthropic-claude",
+        "claude",
+        "claude-ai",
+        "claude-api",
+        "claude-code",
+        "claude-code-communication",
+        "claude-code-guide",
+        "claude-code-skills",
+        "claude-commands",
+        "claude-desktop",
+        "claude-mcp",
+        "claude-sonnet",
+        "code",
+        "mcp",
+        "mcp-agents",
+        "mcp-tools",
+        "vscode-extension"
+      ],
+      "license_spdx": "MIT",
+      "stars": 4743,
+      "forks": 477,
+      "pros": [
+        "Serves as an exhaustive, centralized reference for Claude Code features and configurations.",
+        "Provides practical copy-and-paste examples for CI/CD integrations, GitHub Actions, and custom hooks."
+      ],
+      "cons": [
+        "External model mappings and platform features change rapidly, requiring reference back to official documentation.",
+        "Dense format with extensive configuration options may require significant time to fully digest."
+      ],
+      "security_notes": "The README documents security considerations and states that command hooks can execute arbitrary code execution with the user's privileges. It notes that API keys and authentication tokens can be used for configuration, while explicitly warning against running bypass permissions or certain modes in untrusted environments.",
+      "summary": "This repository provides a comprehensive community guide and reference documentation for Claude Code, covering installation, configuration, slash commands, keybindings, advanced features, and troubleshooting. It includes detailed guides on settings precedence, environment variables, security and permissions, integrations, and automation workflows.",
+      "best_for": "Developers and teams using Claude Code who need a quick reference or deep-dive documentation on CLI configuration, tool permissions, and advanced development workflows.",
+      "highlights": [
+        "Comprehensive documentation for CLI flags, slash commands, and keyboard shortcuts.",
+        "Detailed configuration guides covering environment variables, settings files, and instruction memory hierarchies.",
+        "Advanced feature references including agent teams, subagents, custom skills, sandboxing, and MCP integrations."
+      ],
+      "getting_started": "curl -fsSL https://claude.ai/install.sh | bash",
+      "ai_generated_at": "2026-12-12T10:34:29.225Z",
       "ai_model": "gemini-3.5-flash-lite",
       "listing_status": "unreviewed",
       "last_reviewed": null
