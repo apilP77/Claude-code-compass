@@ -334,6 +334,60 @@
       "last_reviewed": null
     },
     {
+      "id": "zebbern/claude-code-guide",
+      "owner": "zebbern",
+      "name": "claude-code-guide",
+      "url": "https://github.com/zebbern/claude-code-guide",
+      "description": "Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!",
+      "category": "skills",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "ai-agent-tools",
+        "anthropic-claude",
+        "claude",
+        "claude-ai",
+        "claude-api",
+        "claude-code",
+        "claude-code-communication",
+        "claude-code-guide",
+        "claude-code-skills",
+        "claude-commands",
+        "claude-desktop",
+        "claude-mcp",
+        "claude-sonnet",
+        "code",
+        "mcp",
+        "mcp-agents",
+        "mcp-tools",
+        "vscode-extension"
+      ],
+      "license_spdx": "MIT",
+      "stars": 4753,
+      "forks": 477,
+      "pros": [
+        "Comprehensive coverage of native installation methods, system requirements, and configuration options.",
+        "Detailed documentation for extending Claude Code using custom skills, subagents, and hooks."
+      ],
+      "cons": [
+        "The guide covers a rapidly changing tool surface, meaning commands and provider model mappings may quickly become outdated.",
+        "Dense documentation format requires careful navigation to find specific troubleshooting or configuration solutions."
+      ],
+      "security_notes": "The repository documents security best practices and permissions, explicitly noting that broad allow rules can lead to arbitrary code execution if not properly scoped. It explains how authentication tokens and API keys take precedence over interactive logins, while warning that sensitive data and credentials should be managed securely using environment variables or key stores rather than being committed to version-controlled settings files.",
+      "summary": "This repository provides a comprehensive community guide and reference documentation for Claude Code, covering installation, configuration, commands, shortcuts, advanced features, and troubleshooting. It consolidates best practices for using the AI coding assistant effectively across different workflows and environments.",
+      "best_for": "Developers and teams using Claude Code who need a quick reference or configuration guide for advanced CLI features, custom skills, subagents, and third-party integrations.",
+      "highlights": [
+        "Extensive reference documentation for slash commands, environment variables, and CLI flags.",
+        "Guides and configuration instructions for advanced features like subagents, auto mode, plan mode, and plugins.",
+        "Troubleshooting steps and configuration guides for third-party model providers, MCP integration, and hooks."
+      ],
+      "getting_started": "curl -fsSL https://claude.ai/install.sh | bash",
+      "ai_generated_at": "2026-12-18T23:44:50.500Z",
+      "ai_model": "gemini-3.5-flash-lite",
+      "listing_status": "unreviewed",
+      "last_reviewed": null
+    },
+    {
       "id": "diet103/claude-code-infrastructure-showcase",
       "owner": "diet103",
       "name": "claude-code-infrastructure-showcase",
@@ -428,6 +482,52 @@
       ],
       "getting_started": "/plugin marketplace add daymade/claude-code-skills",
       "ai_generated_at": "2026-11-03T02:23:21.708Z",
+      "ai_model": "gemini-3.5-flash-lite",
+      "listing_status": "unreviewed",
+      "last_reviewed": null
+    },
+    {
+      "id": "voltagent/claude-code-skills",
+      "owner": "VoltAgent",
+      "name": "claude-code-skills",
+      "url": "https://github.com/VoltAgent/claude-code-skills",
+      "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "category": "skills",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "awesome-list",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills",
+        "codex",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "gemini-skills",
+        "skills"
+      ],
+      "license_spdx": "MIT",
+      "stars": 38218,
+      "forks": 4524,
+      "pros": [
+        "Curated collection avoids mass-generated AI slop in favor of real-world team contributions.",
+        "Broad compatibility across multiple popular AI coding assistants."
+      ],
+      "cons": [
+        "Skills are curated rather than officially audited by the repository maintainers.",
+        "Listings and links point to external repositories which may change or be modified over time."
+      ],
+      "security_notes": "The repository notes that agent skills can include prompt injections, tool poisoning, hidden malware payloads, or unsafe data handling patterns, and warns that skills may perform arbitrary code execution or handle API keys insecurely. The README does not document specific internal behaviors regarding arbitrary code execution or API keys for individual skills, explicitly advising users to review potential security risks and validate sources themselves.",
+      "summary": "This repository provides a curated collection of real-world Agent Skills created and maintained by leading engineering teams and the community. It acts as a directory organizing skills by framework and developer team for use across various AI coding assistants.",
+      "best_for": "Developers and engineering teams looking to extend AI coding assistants with production-grade skills and domain knowledge.",
+      "highlights": [
+        "Contains a large collection of hand-picked Agent Skills from leading development teams.",
+        "Provides paths and documentation for multiple AI coding assistants like Claude Code, Cursor, and Codex.",
+        "Includes a comprehensive table of contents categorized by official teams and community contributors."
+      ],
+      "getting_started": null,
+      "ai_generated_at": "2026-12-18T23:44:46.035Z",
       "ai_model": "gemini-3.5-flash-lite",
       "listing_status": "unreviewed",
       "last_reviewed": null
