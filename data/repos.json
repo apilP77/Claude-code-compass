@@ -334,6 +334,60 @@
       "last_reviewed": null
     },
     {
+      "id": "zebbern/claude-code-guide",
+      "owner": "zebbern",
+      "name": "claude-code-guide",
+      "url": "https://github.com/zebbern/claude-code-guide",
+      "description": "Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!",
+      "category": "skills",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "ai-agent-tools",
+        "anthropic-claude",
+        "claude",
+        "claude-ai",
+        "claude-api",
+        "claude-code",
+        "claude-code-communication",
+        "claude-code-guide",
+        "claude-code-skills",
+        "claude-commands",
+        "claude-desktop",
+        "claude-mcp",
+        "claude-sonnet",
+        "code",
+        "mcp",
+        "mcp-agents",
+        "mcp-tools",
+        "vscode-extension"
+      ],
+      "license_spdx": "MIT",
+      "stars": 4761,
+      "forks": 476,
+      "pros": [
+        "Provides a single consolidated documentation resource for Claude Code features.",
+        "Includes helpful cheat sheets and configuration examples for quick implementation."
+      ],
+      "cons": [
+        "Guide content may drift as official Claude Code models and commands change rapidly.",
+        "Relies entirely on external authoritative sources for rapidly changing provider mappings."
+      ],
+      "security_notes": "The README notes that command hooks can execute arbitrary code execution with user privileges. It also states that API keys and authentication tokens should be handled securely using environment variables or key stores rather than being committed to settings files.",
+      "summary": "This repository provides a community guide and reference documentation for Claude Code, an official command-line interface and developer tool by Anthropic. It compiles instructions for installation, configuration, command reference, shortcuts, advanced features, and integrations.",
+      "best_for": "Developers and teams using Claude Code who need a comprehensive offline reference for commands, configuration options, hooks, and integrations.",
+      "highlights": [
+        "Comprehensive documentation covering commands, configuration, and security settings.",
+        "Quick reference tables for slash commands, keyboard shortcuts, and environment variables.",
+        "Guides for advanced features including sub-agents, MCP integration, and automated workflows."
+      ],
+      "getting_started": "curl -fsSL https://claude.ai/install.sh | bash",
+      "ai_generated_at": "2026-12-26T00:04:37.083Z",
+      "ai_model": "gemini-3.5-flash-lite",
+      "listing_status": "unreviewed",
+      "last_reviewed": null
+    },
+    {
       "id": "diet103/claude-code-infrastructure-showcase",
       "owner": "diet103",
       "name": "claude-code-infrastructure-showcase",
@@ -428,6 +482,52 @@
       ],
       "getting_started": "/plugin marketplace add daymade/claude-code-skills",
       "ai_generated_at": "2026-11-03T02:23:21.708Z",
+      "ai_model": "gemini-3.5-flash-lite",
+      "listing_status": "unreviewed",
+      "last_reviewed": null
+    },
+    {
+      "id": "voltagent/claude-code-skills",
+      "owner": "VoltAgent",
+      "name": "claude-code-skills",
+      "url": "https://github.com/VoltAgent/claude-code-skills",
+      "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "category": "skills",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "awesome-list",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills",
+        "codex",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "gemini-skills",
+        "skills"
+      ],
+      "license_spdx": "MIT",
+      "stars": 38579,
+      "forks": 4593,
+      "pros": [
+        "Curated collection focuses on proven, real-world skills rather than mass-generated output.",
+        "Comprehensive coverage across multiple tools, languages, and frameworks."
+      ],
+      "cons": [
+        "Skills are maintained by various third parties and may change or break over time.",
+        "Requires manual review and setup for individual skills across different agent paths."
+      ],
+      "security_notes": "The README states that agent skills can include arbitrary code execution, tool poisoning, hidden malware payloads, or unsafe data handling patterns, and notes that API keys are not explicitly documented beyond individual skill configurations or requirements.",
+      "summary": "This repository provides a curated directory of real-world Agent Skills created by engineering teams and the community for tools like Claude Code and Codex. It includes paths, documentation, and references across various technical and professional domains.",
+      "best_for": "Developers and engineering teams looking for production-ready Agent Skills to extend AI coding assistants.",
+      "highlights": [
+        "A large directory of hand-picked Agent Skills from leading development teams.",
+        "Compatibility mappings and project paths for Claude Code, Codex, and other AI tools.",
+        "Clear quality standards and guidelines for building effective Agent Skills."
+      ],
+      "getting_started": null,
+      "ai_generated_at": "2026-12-26T00:04:34.013Z",
       "ai_model": "gemini-3.5-flash-lite",
       "listing_status": "unreviewed",
       "last_reviewed": null
