@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "success",
+  "completed_at": "2027-01-02T01:14:47.351Z",
+  "repositories": [
+    {
+      "id": "voltagent/claude-code-skills",
+      "stars": 38771,
+      "forks": 4655
+    },
+    {
+      "id": "zebbern/claude-code-guide",
+      "stars": 4771,
+      "forks": 475
+    }
+  ]
+}
